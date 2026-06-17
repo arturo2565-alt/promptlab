@@ -1,0 +1,205 @@
+/* ============================================================
+   PromptLab — design tokens
+   Dark-first. Deep green-black surfaces + electric lime accent.
+   Ported from the PromptLab Claude Design handoff bundle.
+   ============================================================ */
+
+:root {
+  /* ---- Brand: Electric Lime (primary) ---- */
+  --lime-300: #e2ff8f;
+  --lime-400: #d2fb63;
+  --lime-500: #bff847;
+  --lime-600: #a4e021;
+  --lime-700: #82b814;
+
+  /* ---- Ink: green-black neutral scale (dark surfaces) ---- */
+  --ink-950: #080b09;
+  --ink-900: #0d1210;
+  --ink-850: #111714;
+  --ink-800: #161e1a;
+  --ink-750: #1c2621;
+  --ink-700: #243029;
+  --ink-600: #324136;
+  --ink-500: #46594c;
+  --ink-400: #647568;
+  --ink-300: #8b9a8f;
+  --ink-200: #b4c0b8;
+  --ink-100: #dde5e0;
+  --ink-050: #f3f8f4;
+
+  /* ---- Secondary creator pops (use sparingly) ---- */
+  --cyan-400: #5be8f0;
+  --cyan-500: #2fd4de;
+  --magenta-400: #ff7ad1;
+  --magenta-500: #f94fbe;
+  --coral-400: #ff8a6b;
+  --coral-500: #ff6b45;
+  --violet-400: #b79bff;
+
+  /* ---- Semantic ---- */
+  --success-500: #5be584;
+  --success-bg: #11211a;
+  --warning-500: #ffc53d;
+  --warning-bg: #241d0e;
+  --danger-500: #ff6b6b;
+  --danger-bg: #261313;
+  --info-500: #5bb8ff;
+  --info-bg: #0f1b26;
+
+  /* ---- Semantic aliases ---- */
+  --surface-page: var(--ink-950);
+  --surface-app: var(--ink-900);
+  --surface-raised: var(--ink-850);
+  --surface-card: var(--ink-800);
+  --surface-card-hover: var(--ink-750);
+  --surface-inset: var(--ink-950);
+  --surface-overlay: rgba(8, 11, 9, 0.72);
+
+  --text-strong: var(--ink-050);
+  --text-body: var(--ink-100);
+  --text-secondary: var(--ink-200);
+  --text-muted: var(--ink-300);
+  --text-faint: var(--ink-400);
+  --text-on-lime: #0a1300;
+
+  --border-subtle: var(--ink-700);
+  --border-default: var(--ink-600);
+  --border-strong: var(--ink-500);
+  --border-focus: var(--lime-500);
+
+  --accent: var(--lime-500);
+  --accent-hover: var(--lime-400);
+  --accent-press: var(--lime-600);
+  --accent-quiet: rgba(191, 248, 71, 0.12);
+  --accent-quiet-border: rgba(191, 248, 71, 0.28);
+
+  --ring: rgba(191, 248, 71, 0.45);
+
+  /* ---- Typography ---- */
+  --font-sans: 'Space Grotesk', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'Space Mono', ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, monospace;
+
+  --tracking-tighter: -0.03em;
+  --tracking-tight: -0.015em;
+  --tracking-widest: 0.14em;
+
+  --leading-tight: 1.05;
+  --leading-snug: 1.2;
+  --leading-relaxed: 1.65;
+
+  /* ---- Spacing / layout ---- */
+  --sidebar-w: 264px;
+  --control-h-sm: 32px;
+  --control-h-md: 40px;
+  --control-h-lg: 48px;
+
+  /* ---- Radii ---- */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-2xl: 28px;
+  --radius-full: 999px;
+
+  /* ---- Shadows (dark-tuned: deep + tight, low spread) ---- */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.55);
+  --shadow-xl: 0 24px 60px rgba(0, 0, 0, 0.6);
+
+  /* ---- Lime glow — the brand signature ---- */
+  --glow-sm: 0 0 0 1px rgba(191, 248, 71, 0.4), 0 2px 12px rgba(191, 248, 71, 0.18);
+  --glow-md: 0 4px 24px rgba(191, 248, 71, 0.3);
+  --glow-lg: 0 8px 48px rgba(191, 248, 71, 0.4);
+  --focus-ring: 0 0 0 3px var(--ring);
+
+  /* ---- Motion ---- */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+  --dur-slow: 360ms;
+
+  --grain-opacity: 0.035;
+}
+
+/* Mono eyebrow / tech label helper */
+.pl-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: var(--tracking-widest);
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+/* Lime gradient text accent (hero headlines, sparingly) */
+.pl-accent-text {
+  background: linear-gradient(96deg, var(--lime-400), var(--lime-600));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Signature grain overlay — drop into a positioned hero/section */
+.pl-grain {
+  position: relative;
+}
+.pl-grain::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: var(--grain-opacity);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* "Thinking" pulse used by the generator's loading state */
+@keyframes pl-pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.08); opacity: 0.85; }
+}
+.pl-pulse {
+  animation: pl-pulse 1.1s var(--ease-out) infinite;
+}
+
+@keyframes pl-spin {
+  to { transform: rotate(360deg); }
+}
+.pl-spin {
+  animation: pl-spin 0.7s linear infinite;
+}
+
+/* Generated-content markdown rendering (Generator output panel) */
+.prose-pl p {
+  margin: 0 0 14px;
+}
+.prose-pl p:last-child {
+  margin-bottom: 0;
+}
+.prose-pl strong {
+  color: var(--text-strong);
+  font-weight: 700;
+}
+.prose-pl ol,
+.prose-pl ul {
+  margin: 0 0 14px;
+  padding-left: 22px;
+}
+.prose-pl li {
+  margin-bottom: 4px;
+}
+
+/* Custom scrollbar (dark) */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--ink-600) transparent;
+}
+*::-webkit-scrollbar { width: 10px; height: 10px; }
+*::-webkit-scrollbar-thumb {
+  background: var(--ink-600);
+  border-radius: var(--radius-full);
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+*::-webkit-scrollbar-thumb:hover { background: var(--ink-500); }

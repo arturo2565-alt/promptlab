@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" role="img" aria-label="PromptLab">
+  <rect width="64" height="64" rx="14" fill="#0D1210"></rect>
+  <path d="M20 21 L31 32 L20 43" stroke="#BFF847" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path>
+  <rect x="35" y="40" width="15" height="6" rx="3" fill="#BFF847"></rect>
+</svg>
